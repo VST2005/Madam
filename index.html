@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #ffffff; /* Change text color to white for readability */
+            background-image: url('https://www.shutterstock.com/image-illustration/vibrant-illustration-hands-holding-smartphone-600nw-2627858549.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* Makes the background stay in place when scrolling */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            position: relative; /* Needed for the pseudo-element overlay */
+        }
+        /* Create a semi-transparent black overlay for better text readability */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .heart-icon {
+            font-size: 3rem;
+            color: #ef4444; /* Red heart */
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flex flex-col items-center justify-center p-6 text-center z-10 relative">
+        <!-- Heart icon using a simple emoji. You can replace with an SVG if you prefer. -->
+        <div class="flex justify-center mb-6">
+            <span class="heart-icon">❤️</span>
+        </div>
+        <h2>
+            hello mam ...     :)
+        </h2>
+        <h1 class="text-4xl sm:text-5xl font-extrabold mb-4 text-pink-300">
+            To My Dearest
+        </h1>
+        <p class="text-lg sm:text-xl leading-relaxed mb-6 font-light">
+            Baby, किसी ने कहा था कि लत सिर्फ नशे की लगती हैं। हमें तो आपकी लग गई हैं..
+        </p>
+        <p class="text-lg sm:text-xl leading-relaxed mb-8 font-light">
+            You are not beautyfull :) , 
+        </p>
+        <div class="mt-6">
+            <p class="text-lg font-semibold text-pink-200">
+                With all my love,
+            </p>
+            <p class="text-xl font-bold mt-1 text-pink-300">
+                Angry Machine :)
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

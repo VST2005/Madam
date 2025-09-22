@@ -4,26 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>For My Dearest</title>
-    <!-- Tailwind CSS CDN for styling -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
 
         body {
             font-family: 'Poppins', sans-serif;
-            color: #ffffff; /* Change text color to white for readability */
+            color: #ffafcc;
             background-image: url('https://www.shutterstock.com/image-illustration/vibrant-illustration-hands-holding-smartphone-600nw-2627858549.jpg');
             background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed; /* Makes the background stay in place when scrolling */
+            background-position: center; 
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            position: relative; /* Needed for the pseudo-element overlay */
+            position: relative; 
         }
-        /* Create a semi-transparent black overlay for better text readability */
+        
         body::before {
             content: '';
             position: absolute;
@@ -48,7 +45,7 @@
 <body>
 
     <div class="flex flex-col items-center justify-center p-6 text-center z-10 relative">
-        <!-- Heart icon using a simple emoji. You can replace with an SVG if you prefer. -->
+        
         <div class="flex justify-center mb-6">
             <span class="heart-icon">❤️</span>
         </div>
